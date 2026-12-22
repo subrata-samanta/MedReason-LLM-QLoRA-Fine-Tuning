@@ -1,6 +1,8 @@
-# 🏥 MedReason-LLM Fine-Tuning with Phi-2
+# Fine-tune Phi-2 for medical reasoning with QLoRA
 
-An end-to-end implementation of fine-tuning Microsoft's Phi-2 Large Language Model using the **MedReason** dataset for clinical reasoning tasks. This project leverages **QLoRA** (Quantized Low-Rank Adaptation) with 8-bit quantization to enable parameter-efficient training on limited hardware resources.
+A notebook that fine-tunes Microsoft's Phi-2 language model on the MedReason clinical reasoning dataset. It loads the model in 8-bit and trains LoRA adapters with Hugging Face Transformers and PEFT, so it fits on a single 16 GB GPU. The demo trains on a 200-record subset. It is for learning and research, not for medical advice.
+
+The article behind this repo: [Fine-tuning Phi-2 for medical reasoning with QLoRA](https://pub.towardsai.net/fine-tuning-phi-2-for-medical-reasoning-with-qlora-72143a67b017) (Towards AI).
 
 ---
 
@@ -142,3 +144,9 @@ This project uses open-source libraries. Please refer to each library’s licens
 - Microsoft [Phi-2](https://huggingface.co/microsoft/phi-2) model  
 - [MedReason](https://huggingface.co/datasets/UCSC-VLAA/MedReason) dataset by UCSC-VLAA  
 - QLoRA by Tim Dettmers et al.
+
+## Related projects
+
+- [RL-Self-Improving-RAG](https://github.com/subrata-samanta/RL-Self-Improving-RAG): RAG with a document ranker trained by policy gradients
+- [Self-Healing-RAG](https://github.com/subrata-samanta/Self-Healing-RAG): corrective RAG with HyDE, reranking and web-search fallback
+- [Chatbot-NeMo-Guardrails](https://github.com/subrata-samanta/Chatbot-NeMo-Guardrails): banking assistant with NeMo Guardrails on Azure OpenAI
